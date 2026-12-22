@@ -1,0 +1,7 @@
+/chrome/
+/firefox/
+*.zip
+__pycache__/
+store-preview.html
+store.png
+store-ko.txt

@@ -1,0 +1,15 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>Quiet Link</title><link rel="stylesheet" href="ui.css"></head>
+<body><header><img src="48.png" width="36" height="36" alt=""><b>Quiet Link</b><span id="count"></span></header>
+<main><fieldset disabled>
+<h2>링크와 클릭</h2>
+<label><div>추적 매개변수 정리<small>페이지 이동 시 UTM, 광고 클릭 ID 등 제거</small></div><input type="checkbox" id="clean"></label>
+<label><div>외부 클릭 추적 차단<small>다른 사이트로 보내는 ping과 일부 비콘 차단</small></div><input type="checkbox" id="ping"></label>
+<h2>요청 헤더</h2>
+<label><div>방문 출처 숨기기<small>외부 요청의 Referer 제거 · 일부 이미지 오류 가능</small></div><input type="checkbox" id="ref"></label>
+<label><div>기기 정보 줄이기<small>모델, CPU, 메모리 등 추가 힌트 헤더 제거</small></div><input type="checkbox" id="hints"></label>
+<label><div>요청 언어를 영어로 통일<small>사이트 언어가 바뀔 수 있어요. JS 언어는 유지해요.</small></div><input type="checkbox" id="lang"></label>
+<h2>보호 예외</h2>
+<label><div>YouTube 호환 모드<small>주요 영상 도메인과 해당 출처의 요청 제외</small></div><input type="checkbox" id="video"></label>
+<form><input id="site" placeholder="example.com" aria-label="예외 도메인" required maxlength="253"><button>추가</button></form>
+<div id="list"></div></fieldset>
+<footer><span id="status" role="status">규칙 확인 중…</span><button id="reset">기본값 복원</button></footer></main><script src="rules.js"></script><script src="popup.js"></script></body></html>
